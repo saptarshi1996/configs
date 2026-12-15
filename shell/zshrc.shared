@@ -1,0 +1,132 @@
+# ─────────────────────────────────────────────────────────────
+# Common Aliases & Environment Setup
+# ─────────────────────────────────────────────────────────────
+
+alias cl="clear"
+alias vzshrc="vim ~/.zshrc"
+alias szshrc="source ~/.zshrc"
+alias szprofile="source ~/.zprofile"
+alias iterm2reset="defaults delete com.googlecode.iterm2 && \
+  rm ~/Library/Preferences/com.googlecode.iterm2.plist"
+alias finder="open -a Finder"
+
+# ───────────────
+# Git Shortcuts
+# ───────────────
+alias gadd="git add"
+alias gcommit="git commit"
+alias gcommitm="git commit -m"
+alias gcout="git checkout"
+alias gcoutb="git checkout -b"
+alias gpull="git pull"
+alias gpullog="git pull origin"
+alias gpush="git push"
+alias gpushup="git push --set-upstream origin"
+alias gcpick="git cherry-pick"
+alias gstash="git stash"
+alias gfetch="git fetch"
+alias gstatus="git status"
+alias gbranch="git branch"
+alias greset="git reset"
+alias gdiff="git diff"
+alias gconfig="git config"
+alias gconfigname="git config user.name"
+alias gconfigemail="git config user.email"
+alias gcreds="git config credential.helper store"
+alias gabort="git merge --abort"
+
+# ─────────────────────────────────────────
+# Docker Environment & Shortcuts
+# ─────────────────────────────────────────
+unset DOCKER_TLS_VERIFY
+unset DOCKER_CERT_PATH
+unset DOCKER_MACHINE_NAME
+unset DOCKER_HOST
+
+alias dkcpup="docker compose up"
+alias dkcpdn="docker compose down"
+alias dkcimgprune="docker image prune"
+alias dkcprune="docker system prune"
+
+# ───────────────
+# Python Helpers
+# ───────────────
+alias python="python3"
+alias pyvenv="python3 -m venv"
+alias pyinstall="pip3 install"
+alias pyrequirements="pip3 install -r requirements.txt"
+alias pypipupgrade="python3 -m pip install --upgrade pip"
+
+# ─────────────────────────────
+# Editor Launch Shortcuts
+# ─────────────────────────────
+alias vcode="open -b com.microsoft.VSCode"
+
+# ──────────────
+# Navigation
+# ──────────────
+alias goprojects="cd ~/Developer/projects && ls"
+alias goconfigs="cd ~/Developer/projects/configs && ls"
+alias goscripts="cd ~/Developer/scripts && ls"
+alias gonotes="cd ~/Developer/notes && ls"
+alias back="cd ~/ && clear"
+
+# ────────────────────────────────────────────────
+# Applications & Developer Tools
+# ────────────────────────────────────────────────
+alias aopen="open -a"
+alias openall="{{OPEN_COMMANDS}}"
+
+# ─────────────────────────────
+# Cache Management
+# ─────────────────────────────
+alias clearcache="rm -rf ~/Library/Caches/"
+alias sizecache="du -h ~/Library/Caches/"
+
+# ─────────────
+# Dock Settings
+# ─────────────
+alias dockmax="defaults delete com.apple.dock tilesize && \
+  defaults write com.apple.dock magnification -bool false && \
+  defaults write com.apple.dock autohide -bool false && \
+  killall Dock"
+
+alias dockmin="defaults write com.apple.dock tilesize -int 16 && \
+  defaults write com.apple.dock magnification -bool true && \
+  defaults write com.apple.dock largesize -float 80 && \
+  defaults write com.apple.dock autohide -bool true && \
+  killall Dock"
+
+alias dockleft="defaults write com.apple.dock orientation -string \
+    'left' && killall Dock"
+alias dockdown="defaults write com.apple.dock orientation -string \
+  'bottom' && killall Dock"
+
+alias dockhide="defaults write com.apple.dock autohide -bool true && \
+    killall Dock"
+alias dockshow="defaults write com.apple.dock autohide -bool false && \
+    killall Dock"
+
+alias dockfast="defaults write com.apple.dock autohide-delay -float 0 && \
+    defaults write com.apple.dock autohide-time-modifier -int 0 && \
+    killall Dock;"
+alias dockslow="defaults delete com.apple.dock autohide-delay && \
+    defaults delete com.apple.dock autohide-time-modifier && killall Dock;"
+
+# ─────────────
+# NVM Settings
+# ─────────────
+export NVM_DIR="$HOME/.nvm"
+[ -s "/opt/homebrew/opt/nvm/nvm.sh" ] && \
+  . "/opt/homebrew/opt/nvm/nvm.sh"
+
+[ -s "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm" ] && \
+  . "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm"
+
+# ─────────────────
+# Homebrew Setup
+# ─────────────────
+eval "$(/opt/homebrew/bin/brew shellenv)"
+
+alias brewall="brew update && brew upgrade && \
+  brew autoremove && brew cleanup --prune=all && clearcache"

@@ -1,0 +1,11 @@
+# ────────────────────────────────────────────────
+# Default zsh-only aliases and settings
+# ────────────────────────────────────────────────
+
+# Directory Listings
+alias ll='ls -alF --color=auto'
+alias la='ls -A --color=auto'
+alias l='ls -CF --color=auto'
+
+# Case-Insensitive Autocompletion
+zstyle ':completion:*' matcher-list 'm:{a-z}={A-Z}'
