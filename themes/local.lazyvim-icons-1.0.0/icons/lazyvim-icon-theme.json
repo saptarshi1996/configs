@@ -1,0 +1,210 @@
+{
+  "fonts": [
+    {
+      "id": "nf",
+      "src": [
+        {
+          "path": "./nerdfont.ttf",
+          "format": "truetype"
+        }
+      ],
+      "weight": "normal",
+      "style": "normal",
+      "size": "100%"
+    }
+  ],
+  "iconDefinitions": {
+    "folder": {
+      "fontCharacter": "\\E5FF",
+      "fontColor": "#89b4fa",
+      "fontId": "nf"
+    },
+    "folderopen": {
+      "fontCharacter": "\\E5FE",
+      "fontColor": "#89b4fa",
+      "fontId": "nf"
+    },
+    "default": {
+      "fontCharacter": "\\F15B",
+      "fontColor": "#6d8086",
+      "fontId": "nf"
+    },
+    "lua": {
+      "fontCharacter": "\\E620",
+      "fontColor": "#51a0cf",
+      "fontId": "nf"
+    },
+    "json": {
+      "fontCharacter": "\\E60B",
+      "fontColor": "#cbcb41",
+      "fontId": "nf"
+    },
+    "md": {
+      "fontCharacter": "\\E73E",
+      "fontColor": "#519aba",
+      "fontId": "nf"
+    },
+    "license": {
+      "fontCharacter": "\\F084",
+      "fontColor": "#cbcb41",
+      "fontId": "nf"
+    },
+    "gear": {
+      "fontCharacter": "\\E615",
+      "fontColor": "#6d8086",
+      "fontId": "nf"
+    },
+    "py": {
+      "fontCharacter": "\\E606",
+      "fontColor": "#ffbc03",
+      "fontId": "nf"
+    },
+    "js": {
+      "fontCharacter": "\\E60C",
+      "fontColor": "#cbcb41",
+      "fontId": "nf"
+    },
+    "ts": {
+      "fontCharacter": "\\E628",
+      "fontColor": "#519aba",
+      "fontId": "nf"
+    },
+    "react": {
+      "fontCharacter": "\\E7BA",
+      "fontColor": "#20c2e3",
+      "fontId": "nf"
+    },
+    "html": {
+      "fontCharacter": "\\E736",
+      "fontColor": "#e44d26",
+      "fontId": "nf"
+    },
+    "css": {
+      "fontCharacter": "\\E749",
+      "fontColor": "#42a5f5",
+      "fontId": "nf"
+    },
+    "git": {
+      "fontCharacter": "\\E702",
+      "fontColor": "#f14c28",
+      "fontId": "nf"
+    },
+    "sh": {
+      "fontCharacter": "\\F489",
+      "fontColor": "#4d5a5e",
+      "fontId": "nf"
+    },
+    "txt": {
+      "fontCharacter": "\\F15C",
+      "fontColor": "#89e051",
+      "fontId": "nf"
+    },
+    "go": {
+      "fontCharacter": "\\E627",
+      "fontColor": "#519aba",
+      "fontId": "nf"
+    },
+    "rs": {
+      "fontCharacter": "\\E68B",
+      "fontColor": "#dea584",
+      "fontId": "nf"
+    },
+    "yaml": {
+      "fontCharacter": "\\E6A8",
+      "fontColor": "#6d8086",
+      "fontId": "nf"
+    },
+    "img": {
+      "fontCharacter": "\\F1C5",
+      "fontColor": "#a074c4",
+      "fontId": "nf"
+    },
+    "lock": {
+      "fontCharacter": "\\F023",
+      "fontColor": "#bbbbbb",
+      "fontId": "nf"
+    },
+    "docker": {
+      "fontCharacter": "\\F308",
+      "fontColor": "#458ee6",
+      "fontId": "nf"
+    },
+    "c": {
+      "fontCharacter": "\\E61E",
+      "fontColor": "#599eff",
+      "fontId": "nf"
+    },
+    "java": {
+      "fontCharacter": "\\E738",
+      "fontColor": "#cc3e44",
+      "fontId": "nf"
+    },
+    "vim": {
+      "fontCharacter": "\\E62B",
+      "fontColor": "#019833",
+      "fontId": "nf"
+    }
+  },
+  "file": "default",
+  "folder": "folder",
+  "folderExpanded": "folderopen",
+  "rootFolder": "folder",
+  "rootFolderExpanded": "folderopen",
+  "fileExtensions": {
+    "lua": "lua",
+    "json": "json",
+    "jsonc": "json",
+    "md": "md",
+    "markdown": "md",
+    "toml": "gear",
+    "ini": "gear",
+    "conf": "gear",
+    "cfg": "gear",
+    "py": "py",
+    "js": "js",
+    "mjs": "js",
+    "cjs": "js",
+    "jsx": "react",
+    "tsx": "react",
+    "ts": "ts",
+    "html": "html",
+    "htm": "html",
+    "css": "css",
+    "scss": "css",
+    "sh": "sh",
+    "zsh": "sh",
+    "bash": "sh",
+    "txt": "txt",
+    "go": "go",
+    "rs": "rs",
+    "yaml": "yaml",
+    "yml": "yaml",
+    "png": "img",
+    "jpg": "img",
+    "jpeg": "img",
+    "gif": "img",
+    "svg": "img",
+    "webp": "img",
+    "lock": "lock",
+    "c": "c",
+    "h": "c",
+    "cpp": "c",
+    "java": "java",
+    "vim": "vim",
+    "itermcolors": "gear"
+  },
+  "fileNames": {
+    "license": "license",
+    "license.md": "license",
+    "licence": "license",
+    "dockerfile": "docker",
+    "docker-compose.yml": "docker",
+    ".gitignore": "git",
+    ".gitattributes": "git",
+    ".gitmodules": "git",
+    ".zshrc": "sh",
+    ".bashrc": "sh",
+    "requirements.txt": "txt",
+    "readme.md": "md"
+  }
+}
